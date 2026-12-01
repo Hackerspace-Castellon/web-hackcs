@@ -50,7 +50,9 @@ Download the PDFs and open them with Foxit PDF Reader.
 <details>
 <summary><strong>Session 3 · Parametric design with Onshape</strong></summary>
 
-Coming soon.
+## <a href="https://drive.google.com/uc?export=download&id=1Plem4gg8rBRBFG2u5_FdeuwkdJhJZGjD" target="_blank" rel="noopener noreferrer">**SLIDES 3 (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1_MnDpc03fvADcn6zzd182iB3h9xOFv4v" target="_blank" rel="noopener noreferrer">**WORKSHEET 3.1 · KEYRING WITH YOUR NAME (PDF)**</a>
 
 </details>
 

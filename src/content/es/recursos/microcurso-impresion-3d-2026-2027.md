@@ -50,7 +50,9 @@ Descarga los PDF y ábrelos con Foxit PDF Reader.
 <details>
 <summary><strong>Sesión 3 · Diseño paramétrico con Onshape</strong></summary>
 
-Próximamente.
+## <a href="https://drive.google.com/uc?export=download&id=1Plem4gg8rBRBFG2u5_FdeuwkdJhJZGjD" target="_blank" rel="noopener noreferrer">**PRESENTACIÓN 3 (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1_MnDpc03fvADcn6zzd182iB3h9xOFv4v" target="_blank" rel="noopener noreferrer">**FICHA 3.1 · LLAVERO CON TU NOMBRE (PDF)**</a>
 
 </details>
 

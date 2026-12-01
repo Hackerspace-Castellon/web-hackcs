@@ -50,7 +50,9 @@ Descarrega els PDF i obre'ls amb Foxit PDF Reader.
 <details>
 <summary><strong>Sessió 3 · Disseny paramètric amb Onshape</strong></summary>
 
-Properament.
+## <a href="https://drive.google.com/uc?export=download&id=1Plem4gg8rBRBFG2u5_FdeuwkdJhJZGjD" target="_blank" rel="noopener noreferrer">**PRESENTACIÓ 3 (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1_MnDpc03fvADcn6zzd182iB3h9xOFv4v" target="_blank" rel="noopener noreferrer">**FITXA 3.1 · CLAUER AMB EL TEU NOM (PDF)**</a>
 
 </details>
 
