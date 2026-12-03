@@ -59,7 +59,15 @@ Download the PDFs and open them with Foxit PDF Reader.
 <details>
 <summary><strong>Session 4 · Designing for printing, without surprises</strong></summary>
 
-Coming soon.
+## <a href="https://drive.google.com/uc?export=download&id=1gtgctBDJ5dwQ72gL0GNeu9-WSR37FBh_" target="_blank" rel="noopener noreferrer">**WORKSHEET 4.1 · KEYRING BOTTLE OPENER (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1Vrp9YCT_D9Q3O8xlzuMTNs18V9DsumGZ" target="_blank" rel="noopener noreferrer">**WORKSHEET 4.2 · SKÅDIS HOOK (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1ahmDwQ2wR_v825Rv5thLd_v5TnZ8F1F-" target="_blank" rel="noopener noreferrer">**WORKSHEET 4.3 · PLANT POT WITH SAUCER (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1mYJmBf9iLTrk958sXh-pqD7JCShEE1_c" target="_blank" rel="noopener noreferrer">**WORKSHEET 4.4 · ON YOUR OWN: FROM IDEA TO PART (AT HOME) (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1KTt7WTfYp6UcQT9FyUt95HrxPz5KSbW9" target="_blank" rel="noopener noreferrer">**WORKSHEET 4.5 · DESIGN BY TALKING: SOLIDCRAFT + CLAUDE (AT HOME) (PDF)**</a>
 
 </details>
 

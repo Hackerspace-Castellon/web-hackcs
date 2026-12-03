@@ -59,7 +59,15 @@ Descarrega els PDF i obre'ls amb Foxit PDF Reader.
 <details>
 <summary><strong>Sessió 4 · Dissenyar per imprimir, sense ensurts</strong></summary>
 
-Properament.
+## <a href="https://drive.google.com/uc?export=download&id=1gtgctBDJ5dwQ72gL0GNeu9-WSR37FBh_" target="_blank" rel="noopener noreferrer">**FITXA 4.1 · OBRIDOR D'AMPOLLES DE CLAUER (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1Vrp9YCT_D9Q3O8xlzuMTNs18V9DsumGZ" target="_blank" rel="noopener noreferrer">**FITXA 4.2 · GANXO PER A SKÅDIS (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1ahmDwQ2wR_v825Rv5thLd_v5TnZ8F1F-" target="_blank" rel="noopener noreferrer">**FITXA 4.3 · TESTO AMB PLAT (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1mYJmBf9iLTrk958sXh-pqD7JCShEE1_c" target="_blank" rel="noopener noreferrer">**FITXA 4.4 · PEL TEU COMPTE: DE LA IDEA A LA PEÇA (PER A CASA) (PDF)**</a>
+
+## <a href="https://drive.google.com/uc?export=download&id=1KTt7WTfYp6UcQT9FyUt95HrxPz5KSbW9" target="_blank" rel="noopener noreferrer">**FITXA 4.5 · DISSENYAR PARLANT: SOLIDCRAFT + CLAUDE (PER A CASA) (PDF)**</a>
 
 </details>
 
